@@ -1,6 +1,6 @@
 // progressive_input_stack.dart
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../core/models/input_field.dart';
 import 'input_fields/text_input_field.dart';
 import 'input_fields/toggle_input_field.dart';
